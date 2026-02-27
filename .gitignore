@@ -1,0 +1,12 @@
+__pycache__/
+.mypy_cache/
+
+venv/
+
+build/
+dist/
+
+downloads/
+downloads.zip
+ffmpeg_bin/
+ignore/
